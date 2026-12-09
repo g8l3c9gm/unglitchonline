@@ -1,13 +1,13 @@
-<!DOCTYPE html>
+<!doctype html>
 <html>
 
 <head>
-  <meta http-equiv="content-type" content="text/html" charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="author" content="unglitchonline">
+  <meta http-equiv="content-type" content="text/html" charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="author" content="unglitchonline" />
   <title>unglitchonline</title>
-  <link href="styles/style_main.css" rel="stylesheet" type="text/css">
-  <link rel="shortcut icon" href="docs/img/af.png">
+  <link href="styles/style_main.css" rel="stylesheet" type="text/css" />
+  <link rel="shortcut icon" href="docs/img/af.png" />
   <style type="text/css">
     h1,
     h2,
@@ -19,7 +19,6 @@
       margin: 0%;
       text-align: left;
     }
-
 
     #bg-canvas {
       position: fixed;
@@ -43,12 +42,28 @@
   <canvas id="bg-canvas"></canvas>
 
   <!-- player -->
-  <div id="player"><audio controls preload="metadata" loop src="docs/sound/at_least_im_pretty.mp3"></audio></div>
+  <!-- <div id="player">
+      <audio
+        controls
+        preload="metadata"
+        loop
+        src="docs/sound/at_least_im_pretty.mp3"
+      ></audio>
+    </div> -->
 
+  <!-- spotify -->
+  <div id="spotify-widget">
+    <img id="album-art" width="56" height="56" alt="" hidden>
+    <div class="spotify-info">
+      <div id="spotify-label" hidden>ahora estoy escuchando en spotify:</div>
+      <div id="track-title">cargando…</div>
+      <div id="track-artist"></div>
+    </div>
+  </div>
 
   <div class="content">
     <header class="header">
-      
+
       <!-- texto generativo -->
       <div class="header-content">
         <div id="typing-text"></div>
@@ -56,50 +71,89 @@
     </header>
     <h1>&nbsp;&nbsp;🌩️</h1>
     <p>&nbsp;&nbsp;&nbsp;&nbsp;gestión cultural ~ creativa de datos</p>
-    <p>&nbsp;&nbsp;&nbsp;&nbsp;<a href="mailto:px@unglitchonline.dpdns.org">[e-mail]</a> <a href="https://saturnoenaries.substack.com">[substack]</a> <a href="semblanza.html">[semblanza]</a></p>
-    <br>
+    <p>&nbsp;&nbsp;&nbsp;&nbsp;<a href="mailto:px@unglitchonline.dpdns.org">[e-mail]</a><a
+        href="https://saturnoenaries.substack.com">[substack]</a><a href="semblanza.html">[semblanza]</a></p>
+    <br />
     <h2>&nbsp;&nbsp;👩‍💻 bots</h2>
     <p>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://bsky.app/profile/cyborgfeminista.bsky.social">bluesky bots</a></p>
     <p>&nbsp;&nbsp;&nbsp;&nbsp;<a href="astrologia-bot.html">astrología bot<span class="new"> new</span></a></p>
     <p>&nbsp;&nbsp;&nbsp;&nbsp;<a href="lovestoris-bot.html">lovestoris bot</a></p>
     <p>&nbsp;&nbsp;&nbsp;&nbsp;<a href="recordaste-bot.html">recordaste bot</a></p>
     <p>&nbsp;&nbsp;&nbsp;&nbsp;<a href="CientoCuarentaEnSLP-bot.html">cientocuarenta en slp bot</a></p>
-    <p>&nbsp;&nbsp;&nbsp;&nbsp;<a href="velocidad-bot.html">velocidad bot</a></p>
-    <br>
+    <p>&nbsp;&nbsp;&nbsp;&nbsp;<a href="velocidad-bot.html">velocidad bot</a>
+    </p>
+    <br />
     <h2>&nbsp;&nbsp;💼 proyectos</h2>
-    <p>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://www.codic-e.org">ecosistema códic-e </a></p>
-    <p>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://www.codic-e.org/cinepanfletos">cinepanfletos</a></p>
-    <p>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://www.instagram.com/cyborgfeminista/">@cyborgfeminista</a></p>
-    <p>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://www.instagram.com/anti.museo/">@anti.museo</a></p>
-    <p>&nbsp;&nbsp;&nbsp;&nbsp;<a href="TDxABLETON.html">registro a talleres ft visualesperros</a></p>
-    <br>
+    <p>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://www.codic-e.org">ecosistema códic-e</a></p>
+    <p>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://www.codic-e.org/cinepanfletos">cinepanfletos</a>
+    </p>
+    <p>
+      &nbsp;&nbsp;&nbsp;&nbsp;<a href="https://www.instagram.com/cyborgfeminista/">@cyborgfeminista</a>
+    </p>
+    <p>
+      &nbsp;&nbsp;&nbsp;&nbsp;<a href="https://www.instagram.com/anti.museo/">@anti.museo</a>
+    </p>
+    <p>
+      &nbsp;&nbsp;&nbsp;&nbsp;<a href="TDxABLETON.html">registro a talleres ft visualesperros</a>
+    </p>
+    <br />
     <h2>&nbsp;&nbsp;🏂 internet: un espacio para moverse</h2>
-    <p>&nbsp;&nbsp;&nbsp;&nbsp;<a href="touchdesigner.html">touchdesigner.toe</a><span class="new"> new</span></p>
-    <p>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://td-websocket.vercel.app">touchdesigner app</a><span class="new"> new</span></p>
-    <p>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://www.59horas.codic-e.org">59 horas</a></p>
-    <p>&nbsp;&nbsp;&nbsp;&nbsp;<a href="elecciones.html">elecciones judiciales 2025</a></p>
-    <p>&nbsp;&nbsp;&nbsp;&nbsp;<a href="a-todas-las-nuevas-generaciones/a-todas-las-nuevas-generaciones.html">a todas las nuevas generaciones</a></p>
-    <p>&nbsp;&nbsp;&nbsp;&nbsp;<a href="titulosuniversitarios.html">chsp el título (universitario)</a></p>
-    <p>&nbsp;&nbsp;&nbsp;&nbsp;<a href="allnewgen.html">all new gen (VNS Matrix)</a></p>
-    <p>&nbsp;&nbsp;&nbsp;&nbsp;<a href="binario-poemas.html">binario poemas</a></p>
-    <p>&nbsp;&nbsp;&nbsp;&nbsp;<a href="noledigasanadie.html">no le digas a nadie</a><span class="new"> new</span></p>
-    <p>&nbsp;&nbsp;&nbsp;&nbsp;<a href="laqueperseveraalcanza.html">la que persevera... alcanza</a></p>
-    <p>&nbsp;&nbsp;&nbsp;&nbsp;<a href="repensarsermujer.html">ser mujer es (expo intervenida)</a></p>
-    <br>
+    <p>
+      &nbsp;&nbsp;&nbsp;&nbsp;<a href="touchdesigner.html">touchdesigner.toe</a><span class="new"> new</span>
+    </p>
+    <p>
+      &nbsp;&nbsp;&nbsp;&nbsp;<a href="https://td-websocket.vercel.app">touchdesigner app</a><span class="new">
+        new</span>
+    </p>
+    <p>
+      &nbsp;&nbsp;&nbsp;&nbsp;<a href="https://www.59horas.codic-e.org">59 horas</a>
+    </p>
+    <p>
+      &nbsp;&nbsp;&nbsp;&nbsp;<a href="elecciones.html">elecciones judiciales 2025</a>
+    </p>
+    <p>
+      &nbsp;&nbsp;&nbsp;&nbsp;<a href="a-todas-las-nuevas-generaciones/a-todas-las-nuevas-generaciones.html">a todas las
+        nuevas generaciones</a>
+    </p>
+    <p>
+      &nbsp;&nbsp;&nbsp;&nbsp;<a href="titulosuniversitarios.html">chsp el título (universitario)</a>
+    </p>
+    <p>
+      &nbsp;&nbsp;&nbsp;&nbsp;<a href="allnewgen.html">all new gen (VNS Matrix)</a>
+    </p>
+    <p>
+      &nbsp;&nbsp;&nbsp;&nbsp;<a href="binario-poemas.html">binario poemas</a>
+    </p>
+    <p>
+      &nbsp;&nbsp;&nbsp;&nbsp;<a href="noledigasanadie.html">no le digas a nadie</a><span class="new"> new</span>
+    </p>
+    <p>
+      &nbsp;&nbsp;&nbsp;&nbsp;<a href="laqueperseveraalcanza.html">la que persevera... alcanza</a>
+    </p>
+    <p>
+      &nbsp;&nbsp;&nbsp;&nbsp;<a href="repensarsermujer.html">ser mujer es (expo intervenida)</a>
+    </p>
+    <br />
     <h2>&nbsp;&nbsp;🔮 bitácoras</h2>
-    <p>&nbsp;&nbsp;&nbsp;&nbsp;<a href="bitacoraunglitchonline.html">bitácora unglitchonline</a></p>
-    <p>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://padlet.com/aoe2eegqr/literatura-expandida-9sk1rxmshdo1vaw3">bitácora de e-literatura</a><span class="new"> new</span></p>
+    <p>
+      &nbsp;&nbsp;&nbsp;&nbsp;<a href="bitacoraunglitchonline.html">bitácora unglitchonline</a>
+    </p>
+    <p>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://padlet.com/aoe2eegqr/literatura-expandida-9sk1rxmshdo1vaw3">bitácora
+        dee-literatura</a><span class="new"> new</span></p>
     <p>&nbsp;&nbsp;&nbsp;&nbsp;<a href="bitacoradecuerpos.html">bitácora de cuerpos</a></p>
     <p>&nbsp;&nbsp;&nbsp;&nbsp;<a href="bitacoradepantallas.html">bitácora de pantallas</a></p>
     <p>&nbsp;&nbsp;&nbsp;&nbsp;<a href="bitacoradegestion.html">bitácora de gestión cooltural</a></p>
     <p>&nbsp;&nbsp;&nbsp;&nbsp;<a href="epub.html">textos en .epub</a></p>
-    <p>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://1drv.ms/f/c/a784dd385a483b29/IgApO0haON2EIICnpgAAAAAAAeHlPI2JZvY0RJL1Uy3ogv4?e=aEnghS">biblioteca (onedrive link)</a></p>
+    <p>&nbsp;&nbsp;&nbsp;&nbsp;<a
+        href="https://1drv.ms/f/c/a784dd385a483b29/IgApO0haON2EIICnpgAAAAAAAeHlPI2JZvY0RJL1Uy3ogv4?e=aEnghS">biblioteca(onedrive
+        link)</a>
+    </p>
   </div>
 
   <!-- scripts -->
   <script src="script/encabezado.js"></script>
   <script src="script/particulas.js"></script>
-  <script src="script/player.js"></script>
+  <script src="script/spotify.js"></script>
 </body>
 
 </html>

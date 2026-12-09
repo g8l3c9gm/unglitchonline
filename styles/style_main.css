@@ -71,6 +71,23 @@ body {
 }
 
 @media (max-width: 768px) {
+      #player {
+            width: 230px;
+            padding: 4px 6px;
+      }
+
+      #player audio {
+            height: 30px;
+      }
+
+      #album-art {
+            width: 40px;
+            height: 40px;
+      }
+
+      #spotify-label {
+            font-size: 9px;
+      }
       body {
             background: linear-gradient(100deg, #ea698b, #ffd6ff, #d55d92, #c05299, #e7c6ff, #ac46a1, #973aa8, #822faf, #c05299, #6d23b6, #6411ad, #dc93f6, #571089, #973aa8, #47126b);
             background-size: 2600% 2600%;
@@ -129,6 +146,77 @@ body {
       #float-player audio {
             height: 30px;
       }
+
+      #spotify-widget {
+            width: 230px;
+            padding: 4px 6px;
+      }
+
+      #album-art {
+            width: 40px;
+            height: 40px;
+      }
+
+      #spotify-label {
+            font-size: 9px;
+      }
+}
+
+/* widget de spotify dentro del reproductor */
+#spotify-widget {
+      position: fixed;
+      top: 0;
+      left: 0;
+      z-index: 5;
+      box-sizing: border-box;
+      width: 300px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 8px 10px;
+      text-align: left;
+      color: whitesmoke;
+      line-height: 1.3;
+      background: #FB6ECC;
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      box-shadow: 0 4px 24px rgba(124, 92, 255, 0.35);
+      will-change: transform;
+}
+
+#album-art {
+      display: block;
+      flex-shrink: 0;
+      object-fit: cover;
+      border: 1px solid rgba(255, 255, 255, 0.25);
+}
+
+#spotify-widget [hidden] {
+      display: none;
+}
+
+.spotify-info {
+      min-width: 0;
+      /* permite recortar textos largos */
+}
+
+#spotify-label {
+      font-size: 10px;
+}
+
+#track-title,
+#track-artist {
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+}
+
+#track-title {
+      font-size: 13px;
+      font-weight: bold;
+}
+
+#track-artist {
+      font-size: 11px;
 }
 
 .header {
