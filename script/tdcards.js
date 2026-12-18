@@ -18,25 +18,25 @@
     };
 
     const ITEMS = [{
-        imageUrl: 'docs/img/compulsion_de_repeticion.webp',
+        imageUrl: '../docs/img/compulsion_de_repeticion.webp',
         title: 'compulsión de repetición',
-        link: 'http://www.unglitchonline.qd.je/docs/toe/compulsion_de_repeticion.zip',
-        download: 'docs/toe/compulsion_de_repeticion.zip'
+        link: 'http://www.unglitchonline.dpdns.org/docs/toe/compulsion_de_repeticion.zip',
+        download: '../docs/toe/compulsion_de_repeticion.zip'
     }, {
-        imageUrl: 'docs/img/tracking.webp',
+        imageUrl: '../docs/img/tracking.webp',
         title: 'tracking',
-        link: 'http://www.unglitchonline.qd.je/docs/toe/tracking.zip',
-        download: 'docs/toe/tracking.zip'
+        link: 'http://www.unglitchonline.dpdns.org/docs/toe/tracking.zip',
+        download: '../docs/toe/tracking.zip'
     }, {
-        imageUrl: 'docs/img/antigala.webp',
+        imageUrl: '../docs/img/antigala.webp',
         title: 'antigala',
-        link: 'http://www.unglitchonline.qd.je/docs/toe/antigala.zip',
-        download: 'docs/toe/antigala.zip'
+        link: 'http://www.unglitchonline.dpdns.org/docs/toe/antigala.zip',
+        download: '../docs/toe/antigala.zip'
     }, {
-        imageUrl: 'docs/img/fiac.webp',
+        imageUrl: '../docs/img/fiac.webp',
         title: 'fiac 2024',
-        link: 'http://www.unglitchonline.qd.je/docs/toe/fiac.zip',
-        download: 'docs/toe/fiac.zip'
+        link: 'http://www.unglitchonline.dpdns.org/docs/toe/fiac.zip',
+        download: '../docs/toe/fiac.zip'
     }];
 
     const container = document.getElementById('carousel');

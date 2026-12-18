@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta http-equiv="content-type" content="text/html" charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="author" content="abigailfuentes">
+    <title>/no-le-digas-a-nadie</title>
+    <link rel="shortcut icon" href="../docs/img/af.png">
+    <style type="text/css">
+        body {
+            font-family: Arial, sans-serif;
+            background-image: url("../docs/img/dont_tell4.gif");
+            background-size: cover;
+            background-attachment: fixed;
+            max-width: 600px;
+            margin: 0 auto;
+            padding: 20px;
+            color: white;
+        }
+
+        #contenido-guardado {
+            margin-top: 20px;
+            color: black;
+            padding: 10px;
+            border: 1px solid #ccc;
+            background-color: #f9f9f9;
+        }
+
+        .registro {
+            margin-bottom: 10px;
+            padding: 5px;
+            border-bottom: 1px solid #ddd;
+        }
+
+        .popup {
+            display: none;
+            position: fixed;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            z-index: 1000;
+            border: 2px solid #000;
+            padding: 10px;
+            background-color: #fff;
+        }
+
+        .popup img {
+            max-width: 100%;
+            height: auto;
+        }
+
+        .popup-close {
+            cursor: pointer;
+            position: absolute;
+            top: 5%;
+            right: 10px;
+            font-size: 18px;
+        }
+
+        .overlay {
+            display: none;
+            position: fixed;
+            top: 0%;
+            left: 0%;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.5);
+            z-index: 999;
+        }
+
+        input,
+        button {
+            padding: 10px;
+            margin: 5px 0;
+            width: 100%;
+            box-sizing: border-box;
+        }
+    </style>
+</head>
+
+<body>
+    <audio src="../docs/sound/poema_para_mi_abuela.mp3" preload="auto" autoplay controls loop></audio>
+    <div id="overlay" class="overlay"></div>
+    <div id="popup" class="popup">
+        <span id="popup-close" class="popup-close">&times;</span>
+        <img id="popup-image" src="" alt="Imagen de Pop-up">
+    </div>
+    <h2>a veces el peso de la cotidianeidad es demasiada que la lavadora se rehúsa a funcionar</h2>
+    <p>las mujeres en mi familia lavan</p>
+    <p>y barren</p>
+    <p>trapean el piso</p>
+    <p>y a veces tienen tiempo para soñar</p>
+    <p>poco para escribir </p>
+    <p>pero nunca para ser</p>
+    <p>la ropa sucia se mezcla con charlas de educación sexual</p>
+    <p>y el día de sacudir el librero en una clase de cómo cocer arroz</p>
+    <p>las mujeres en mi familia lavan</p>
+    <p>y barren</p>
+    <p>pero nunca sueñan</p>
+    <p>se pasan años de juventud planeando</p>
+    <p>y barriendo</p>
+    <p>y susurrando</p>
+    <p>planes que incluyen hombres violentos</p>
+    <p>junto a sus cuerpos</p>
+    <p>por las noches</p>
+    <p>acostados </p>
+    <p>se querían tomar medidas extremas</p>
+    <p>para pasar por debajo del mantel todas las marcas moradas</p>
+    <p>y los rasguños accidentales</p>
+    <p>las mujeres en mi familia lavan</p>
+    <p>y barren</p>
+    <p>y aprenden de bases y maquillaje</p>
+    <p>para cubrir ojos morados</p>
+    <p>asustadas de dejar tonos más claros sobre la piel enrojecida</p><br><br>
+    <label for="entrada-datos">espacio anónimo, comparte tu historia...</label>
+    <input type="text" id="entrada-datos" placeholder="espacio anónimo, comparte tu historia...">
+    <button onclick="guardarYMostrar()">guardar</button>
+
+    <div id="contenido-guardado">
+        <strong>🪼🪼🪼</strong>
+        <div id="mostrar-datos"></div>
+    </div>
+    <script src="../script/no-le-digas-a-nadie.js"></script>
+    <script src="../script/img-no-le-digas-a-nadie.js"></script>
+</body>
+
+</html>
